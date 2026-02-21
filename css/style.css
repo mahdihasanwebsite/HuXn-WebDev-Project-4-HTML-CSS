@@ -1,0 +1,54 @@
+body {
+   background: #e9e7e7;
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    position: relative;
+    width: 1000px;
+    height: 600px;
+   background: #dbd8d8fa;
+}
+
+.okk {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    transition: all .5s;
+}
+
+.thik1 {
+     background-image: url(../images/1\ \ \(1\).jpg);
+      background-position: center;
+    background-size: cover;
+   clip-path: polygon(0 0 , 46% 0, 39% 100%,0 100% );
+}
+.thik2 {
+     background-image: url(../images/1\ \ \(2\).jpg);
+      background-position: center;
+    background-size: cover;
+     clip-path: polygon(19% 0 , 87% 0, 64% 100%,33% 100% );
+    
+}
+.thik3 {
+      background-image: url(../images/3.jpg);
+      background-position: center;
+    background-size: cover;
+     clip-path: polygon(82% 0 , 100% 0, 100% 100%,63% 100% );
+}
+
+.container:hover .okk {
+    clip-path: polygon(100% 0, 100% 0, 100% 100% , 100% 100%);
+}
+
+.container .okk:hover {
+    clip-path: polygon( 0 0, 100% 0, 100% 100%, 0% 100%);
+}
+
